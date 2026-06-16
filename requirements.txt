@@ -1,0 +1,10 @@
+# Local editable SDK
+-e ./../claude-agent-sdk-python
+
+# Core
+numpy>=1.24.0
+scikit-learn>=1.3.0
+anyio>=4.0.0
+
+# Optional: better local embeddings (falls back to TF-IDF if not installed)
+# sentence-transformers>=2.5.0
